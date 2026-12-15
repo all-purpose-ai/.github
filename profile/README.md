@@ -1,8 +1,5 @@
 <a href="https://allpurpose.com/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/all-purpose.svg#still">
-    <img src="./assets/all-purpose.svg" alt="All Purpose">
-  </picture>
+  <img src="./assets/all-purpose.png" alt="All Purpose">
 </a>
 
 **Building safe, capable, and efficient collective intelligence.**
