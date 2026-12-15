@@ -13,7 +13,7 @@
 
 ## Open source
 
-We believe the next generation of AI systems will involve many people and agents working together across organizational boundaries. Open protocols and open-source software are essential to making that possible.
+We expect to build and contribute to many open-source projects. MindRoom is one of them.
 
 <h3>
   <picture>
